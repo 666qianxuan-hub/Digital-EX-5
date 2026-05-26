@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2017.4 (64-bit)
+# SW Build 2086221 on Fri Dec 15 20:55:39 MST 2017
+# IP Build 2085800 on Fri Dec 15 22:25:07 MST 2017
+# Start of session at: Tue May 26 17:16:44 2026
+# Process ID: 12412
+# Current directory: C:/Users/Hzs/Desktop/Digital Ex/Digital EX
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent14352 C:\Users\Hzs\Desktop\Digital Ex\Digital EX\Digital EX.xpr
+# Log file: C:/Users/Hzs/Desktop/Digital Ex/Digital EX/vivado.log
+# Journal file: C:/Users/Hzs/Desktop/Digital Ex/Digital EX\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.xpr}
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new
+file mkdir {C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new}
+close [ open {C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new/111.v} w ]
+add_files {{C:/Users/Hzs/Desktop/Digital Ex/Digital EX/Digital EX.srcs/sources_1/new/111.v}}
+update_compile_order -fileset sources_1
