@@ -1,7 +1,7 @@
 Copyright 1986-2017 Xilinx, Inc. All Rights Reserved.
 -------------------------------------------------------------------------------------------------------------------------------------------
 | Tool Version     : Vivado v.2017.4 (win64) Build 2086221 Fri Dec 15 20:55:39 MST 2017
-| Date             : Tue May 26 19:20:38 2026
+| Date             : Tue May 26 19:59:15 2026
 | Host             : DESKTOP-TM1C1DR running 64-bit major release  (build 9200)
 | Command          : report_power -file alu_top_power_routed.rpt -pb alu_top_power_summary_routed.pb -rpx alu_top_power_routed.rpx
 | Design           : alu_top
@@ -29,20 +29,20 @@ Table of Contents
 1. Summary
 ----------
 
-+--------------------------+--------------+
-| Total On-Chip Power (W)  | 2.715        |
-| Design Power Budget (W)  | Unspecified* |
-| Power Budget Margin (W)  | NA           |
-| Dynamic (W)              | 2.546        |
-| Device Static (W)        | 0.170        |
-| Effective TJA (C/W)      | 11.5         |
-| Max Ambient (C)          | 53.7         |
-| Junction Temperature (C) | 56.3         |
-| Confidence Level         | Low          |
-| Setting File             | ---          |
-| Simulation Activity File | ---          |
-| Design Nets Matched      | NA           |
-+--------------------------+--------------+
++--------------------------+---------------------------------+
+| Total On-Chip Power (W)  | 7.809 (Junction temp exceeded!) |
+| Design Power Budget (W)  | Unspecified*                    |
+| Power Budget Margin (W)  | NA                              |
+| Dynamic (W)              | 7.048                           |
+| Device Static (W)        | 0.761                           |
+| Effective TJA (C/W)      | 11.5                            |
+| Max Ambient (C)          | 0.0                             |
+| Junction Temperature (C) | 115.1                           |
+| Confidence Level         | Low                             |
+| Setting File             | ---                             |
+| Simulation Activity File | ---                             |
+| Design Nets Matched      | NA                              |
++--------------------------+---------------------------------+
 * Specify Design Power Budget using, set_operating_conditions -design_power_budget <value in Watts>
 
 
@@ -52,16 +52,17 @@ Table of Contents
 +----------------+-----------+----------+-----------+-----------------+
 | On-Chip        | Power (W) | Used     | Available | Utilization (%) |
 +----------------+-----------+----------+-----------+-----------------+
-| Slice Logic    |     0.108 |       66 |       --- |             --- |
-|   LUT as Logic |     0.083 |       31 |     53200 |            0.06 |
+| Slice Logic    |     0.174 |       89 |       --- |             --- |
+|   LUT as Logic |     0.148 |       42 |     53200 |            0.08 |
 |   CARRY4       |     0.011 |        4 |     13300 |            0.03 |
 |   Register     |     0.008 |       19 |    106400 |            0.02 |
 |   BUFG         |     0.006 |        1 |        32 |            3.13 |
+|   F7/F8 Muxes  |    <0.001 |        3 |     53200 |           <0.01 |
 |   Others       |     0.000 |        2 |       --- |             --- |
-| Signals        |     0.193 |       72 |       --- |             --- |
-| I/O            |     2.244 |       29 |       125 |           23.20 |
-| Static Power   |     0.170 |          |           |                 |
-| Total          |     2.715 |          |           |                 |
+| Signals        |     0.253 |       89 |       --- |             --- |
+| I/O            |     6.622 |       32 |       125 |           25.60 |
+| Static Power   |     0.761 |          |           |                 |
+| Total          |     7.809 |          |           |                 |
 +----------------+-----------+----------+-----------+-----------------+
 
 
@@ -71,20 +72,20 @@ Table of Contents
 +-----------+-------------+-----------+-------------+------------+
 | Source    | Voltage (V) | Total (A) | Dynamic (A) | Static (A) |
 +-----------+-------------+-----------+-------------+------------+
-| Vccint    |       1.000 |     0.374 |       0.349 |      0.024 |
-| Vccaux    |       1.800 |     0.100 |       0.080 |      0.020 |
-| Vcco33    |       3.300 |     0.623 |       0.622 |      0.001 |
+| Vccint    |       1.000 |     0.689 |       0.475 |      0.214 |
+| Vccaux    |       1.800 |     0.318 |       0.241 |      0.078 |
+| Vcco33    |       3.300 |     1.862 |       1.861 |      0.001 |
 | Vcco25    |       2.500 |     0.000 |       0.000 |      0.000 |
 | Vcco18    |       1.800 |     0.000 |       0.000 |      0.000 |
 | Vcco15    |       1.500 |     0.000 |       0.000 |      0.000 |
 | Vcco135   |       1.350 |     0.000 |       0.000 |      0.000 |
 | Vcco12    |       1.200 |     0.000 |       0.000 |      0.000 |
 | Vccaux_io |       1.800 |     0.000 |       0.000 |      0.000 |
-| Vccbram   |       1.000 |     0.002 |       0.000 |      0.002 |
+| Vccbram   |       1.000 |     0.016 |       0.000 |      0.016 |
 | MGTAVcc   |       1.000 |     0.000 |       0.000 |      0.000 |
 | MGTAVtt   |       1.200 |     0.000 |       0.000 |      0.000 |
 | MGTVccaux |       1.800 |     0.000 |       0.000 |      0.000 |
-| Vccpint   |       1.000 |     0.045 |       0.000 |      0.045 |
+| Vccpint   |       1.000 |     0.327 |       0.000 |      0.327 |
 | Vccpaux   |       1.800 |     0.010 |       0.000 |      0.010 |
 | Vccpll    |       1.800 |     0.003 |       0.000 |      0.003 |
 | Vcco_ddr  |       1.500 |     0.000 |       0.000 |      0.000 |
@@ -145,7 +146,7 @@ Table of Contents
 +---------+-----------+
 | Name    | Power (W) |
 +---------+-----------+
-| alu_top |     2.546 |
+| alu_top |     7.048 |
 +---------+-----------+
 
 
