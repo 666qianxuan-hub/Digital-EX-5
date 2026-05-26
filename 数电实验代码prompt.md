@@ -2,18 +2,18 @@
 要求：不清楚就问，不要自作主张。
 
 【1】参考资料（PDF 路径）（我已在python环境下载了PyPDF2，调用自行查看）
-- ==实验要求/讲义：=="C:\Users\Hzs\Desktop\Digital Ex\实验五  ALU的FPGA设计实验.pdf"
-- ==开发板手册：=="C:\Users\Hzs\Desktop\Digital Ex\黑金AX7020开发板用户手册V2.2.pdf"
-- ==拓展板手册手册：=="C:\Users\Hzs\Desktop\Digital Ex\黑金7020拓展板用户手册.pdf"
+- ==实验要求/讲义：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\实验五  ALU的FPGA设计实验.pdf"
+- ==开发板手册：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\黑金AX7020开发板用户手册V2.2.pdf"
+- ==拓展板手册手册：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\黑金7020拓展板用户手册.pdf"
 
 【2】工程信息
-- ==Vivado 工程根目录：=="C:\Users\Hzs\Desktop\Digital Ex\Digital EX"
+- ==Vivado 工程根目录：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\Digital EX"
 - 芯片型号：xc7z020clg400-1
 
 【3】输出文件夹（只给文件夹）
-- ==设计源文件输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Digital EX\Digital EX.srcs\sources_1\new"
-- ==仿真 testbench 输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Digital EX\Digital EX.srcs\sim_1\new"
-- ==约束 XDC 输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Digital EX\Digital EX.srcs\constrs_1\new"
+- ==设计源文件输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\Digital EX\Digital EX.srcs\sources_1\new"
+- ==仿真 testbench 输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\Digital EX\Digital EX.srcs\sim_1\new"
+- ==约束 XDC 输出目录：=="C:\Users\Hzs\Desktop\Digital Ex\Ex5\Digital EX\Digital EX.srcs\constrs_1"
 - 若你需要文件名，请先问我确认。
 
 【4】已知硬件连接/接口信息（可选，无则自行选择）
