@@ -1,0 +1,675 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Sun May 31 21:54:30 2026
+| Host         : LAPTOP-21A831KV running 64-bit major release  (build 9200)
+| Command      : report_timing -max_paths 10 -file D:/course/DigitalDesign1/Experiment/0531ex5/ex5/output/reports/post_synth_timing.rpt
+| Design       : top
+| Device       : 7z020-clg400
+| Speed File   : -1  PRODUCTION 1.12 2019-11-22
+| Design State : Synthesized
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Timing Report
+
+Slack (MET) :             16.222ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[16]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.642ns  (logic 2.021ns (55.491%)  route 1.621ns (44.509%))
+  Logic Levels:           5  (CARRY4=4 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331     5.700 r  u_debounce/cnt_reg[16]_i_2/O[3]
+                         net (fo=1, unplaced)         0.618     6.318    u_debounce/cnt0[16]
+                         LUT5 (Prop_lut5_I4_O)        0.307     6.625 r  u_debounce/cnt[16]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.625    u_debounce/cnt_0[16]
+                         FDCE                                         r  u_debounce/cnt_reg[16]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[16]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[16]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.625    
+  -------------------------------------------------------------------
+                         slack                                 16.222    
+
+Slack (MET) :             16.339ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[12]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.525ns  (logic 1.904ns (54.014%)  route 1.621ns (45.986%))
+  Logic Levels:           4  (CARRY4=3 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[3])
+                                                      0.331     5.583 r  u_debounce/cnt_reg[12]_i_2/O[3]
+                         net (fo=1, unplaced)         0.618     6.201    u_debounce/cnt0[12]
+                         LUT5 (Prop_lut5_I4_O)        0.307     6.508 r  u_debounce/cnt[12]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.508    u_debounce/cnt_0[12]
+                         FDCE                                         r  u_debounce/cnt_reg[12]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[12]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[12]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.508    
+  -------------------------------------------------------------------
+                         slack                                 16.339    
+
+Slack (MET) :             16.352ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[19]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.512ns  (logic 2.057ns (58.571%)  route 1.455ns (41.429%))
+  Logic Levels:           6  (CARRY4=5 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.486 r  u_debounce/cnt_reg[16]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.486    u_debounce/cnt_reg[16]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256     5.742 r  u_debounce/cnt_reg[19]_i_3/O[2]
+                         net (fo=1, unplaced)         0.452     6.194    u_debounce/cnt0[19]
+                         LUT5 (Prop_lut5_I4_O)        0.301     6.495 r  u_debounce/cnt[19]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.495    u_debounce/cnt_0[19]
+                         FDCE                                         r  u_debounce/cnt_reg[19]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[19]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[19]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.495    
+  -------------------------------------------------------------------
+                         slack                                 16.352    
+
+Slack (MET) :             16.414ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[18]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.450ns  (logic 2.135ns (61.884%)  route 1.315ns (38.116%))
+  Logic Levels:           6  (CARRY4=5 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.486 r  u_debounce/cnt_reg[16]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.486    u_debounce/cnt_reg[16]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     5.823 r  u_debounce/cnt_reg[19]_i_3/O[1]
+                         net (fo=1, unplaced)         0.312     6.135    u_debounce/cnt0[18]
+                         LUT5 (Prop_lut5_I4_O)        0.298     6.433 r  u_debounce/cnt[18]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.433    u_debounce/cnt_0[18]
+                         FDCE                                         r  u_debounce/cnt_reg[18]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[18]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[18]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.433    
+  -------------------------------------------------------------------
+                         slack                                 16.414    
+
+Slack (MET) :             16.458ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[6]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.406ns  (logic 1.792ns (52.613%)  route 1.614ns (47.387%))
+  Logic Levels:           3  (CARRY4=2 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     5.472 r  u_debounce/cnt_reg[8]_i_2/O[1]
+                         net (fo=1, unplaced)         0.611     6.083    u_debounce/cnt0[6]
+                         LUT5 (Prop_lut5_I4_O)        0.306     6.389 r  u_debounce/cnt[6]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.389    u_debounce/cnt_0[6]
+                         FDCE                                         r  u_debounce/cnt_reg[6]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[6]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[6]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.389    
+  -------------------------------------------------------------------
+                         slack                                 16.458    
+
+Slack (MET) :             16.469ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[15]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.395ns  (logic 1.940ns (57.143%)  route 1.455ns (42.857%))
+  Logic Levels:           5  (CARRY4=4 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[2])
+                                                      0.256     5.625 r  u_debounce/cnt_reg[16]_i_2/O[2]
+                         net (fo=1, unplaced)         0.452     6.077    u_debounce/cnt0[15]
+                         LUT5 (Prop_lut5_I4_O)        0.301     6.378 r  u_debounce/cnt[15]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.378    u_debounce/cnt_0[15]
+                         FDCE                                         r  u_debounce/cnt_reg[15]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[15]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[15]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.378    
+  -------------------------------------------------------------------
+                         slack                                 16.469    
+
+Slack (MET) :             16.523ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[14]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.341ns  (logic 2.026ns (60.640%)  route 1.315ns (39.359%))
+  Logic Levels:           5  (CARRY4=4 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[1])
+                                                      0.337     5.706 r  u_debounce/cnt_reg[16]_i_2/O[1]
+                         net (fo=1, unplaced)         0.312     6.018    u_debounce/cnt0[14]
+                         LUT5 (Prop_lut5_I4_O)        0.306     6.324 r  u_debounce/cnt[14]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.324    u_debounce/cnt_0[14]
+                         FDCE                                         r  u_debounce/cnt_reg[14]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[14]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[14]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.324    
+  -------------------------------------------------------------------
+                         slack                                 16.523    
+
+Slack (MET) :             16.523ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[4]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[17]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.341ns  (logic 2.027ns (60.670%)  route 1.314ns (39.330%))
+  Logic Levels:           6  (CARRY4=5 LUT5=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[4]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[4]/Q
+                         net (fo=2, unplaced)         0.994     4.455    u_debounce/cnt[4]
+                         CARRY4 (Prop_carry4_S[3]_CO[3])
+                                                      0.671     5.126 r  u_debounce/cnt_reg[4]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.009     5.135    u_debounce/cnt_reg[4]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.252 r  u_debounce/cnt_reg[8]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.252    u_debounce/cnt_reg[8]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.369 r  u_debounce/cnt_reg[12]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.369    u_debounce/cnt_reg[12]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_CO[3])
+                                                      0.117     5.486 r  u_debounce/cnt_reg[16]_i_2/CO[3]
+                         net (fo=1, unplaced)         0.000     5.486    u_debounce/cnt_reg[16]_i_2_n_0
+                         CARRY4 (Prop_carry4_CI_O[0])
+                                                      0.232     5.718 r  u_debounce/cnt_reg[19]_i_3/O[0]
+                         net (fo=1, unplaced)         0.311     6.029    u_debounce/cnt0[17]
+                         LUT5 (Prop_lut5_I4_O)        0.295     6.324 r  u_debounce/cnt[17]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.324    u_debounce/cnt_0[17]
+                         FDCE                                         r  u_debounce/cnt_reg[17]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[17]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[17]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.324    
+  -------------------------------------------------------------------
+                         slack                                 16.523    
+
+Slack (MET) :             16.559ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[10]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/btn_debounced_reg/D
+                            (rising edge-triggered cell FDPE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.305ns  (logic 1.145ns (34.644%)  route 2.160ns (65.356%))
+  Logic Levels:           4  (LUT4=2 LUT5=1 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[10]/Q
+                         net (fo=2, unplaced)         0.752     4.213    u_debounce/cnt[10]
+                         LUT4 (Prop_lut4_I1_O)        0.295     4.508 r  u_debounce/cnt[19]_i_7/O
+                         net (fo=1, unplaced)         0.449     4.957    u_debounce/cnt[19]_i_7_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.124     5.081 r  u_debounce/cnt[19]_i_6/O
+                         net (fo=1, unplaced)         0.449     5.530    u_debounce/cnt[19]_i_6_n_0
+                         LUT6 (Prop_lut6_I5_O)        0.124     5.654 r  u_debounce/cnt[19]_i_2/O
+                         net (fo=21, unplaced)        0.510     6.164    u_debounce/cnt[19]_i_2_n_0
+                         LUT4 (Prop_lut4_I0_O)        0.124     6.288 r  u_debounce/btn_debounced_i_1/O
+                         net (fo=1, unplaced)         0.000     6.288    u_debounce/btn_debounced_i_1_n_0
+                         FDPE                                         r  u_debounce/btn_debounced_reg/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDPE                                         r  u_debounce/btn_debounced_reg/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDPE (Setup_fdpe_C_D)        0.044    22.847    u_debounce/btn_debounced_reg
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.288    
+  -------------------------------------------------------------------
+                         slack                                 16.559    
+
+Slack (MET) :             16.559ns  (required time - arrival time)
+  Source:                 u_debounce/cnt_reg[10]/C
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Destination:            u_debounce/cnt_reg[0]/D
+                            (rising edge-triggered cell FDCE clocked by sys_clk  {rise@0.000ns fall@10.000ns period=20.000ns})
+  Path Group:             sys_clk
+  Path Type:              Setup (Max at Slow Process Corner)
+  Requirement:            20.000ns  (sys_clk rise@20.000ns - sys_clk rise@0.000ns)
+  Data Path Delay:        3.305ns  (logic 1.145ns (34.644%)  route 2.160ns (65.356%))
+  Logic Levels:           4  (LUT4=2 LUT5=1 LUT6=1)
+  Clock Path Skew:        -0.145ns (DCD - SCD + CPR)
+    Destination Clock Delay (DCD):    2.717ns = ( 22.717 - 20.000 ) 
+    Source Clock Delay      (SCD):    2.983ns
+    Clock Pessimism Removal (CPR):    0.121ns
+  Clock Uncertainty:      0.035ns  ((TSJ^2 + TIJ^2)^1/2 + DJ) / 2 + PE
+    Total System Jitter     (TSJ):    0.071ns
+    Total Input Jitter      (TIJ):    0.000ns
+    Discrete Jitter          (DJ):    0.000ns
+    Phase Error              (PE):    0.000ns
+
+    Location             Delay type                Incr(ns)  Path(ns)    Netlist Resource(s)
+  -------------------------------------------------------------------    -------------------
+                         (clock sys_clk rise edge)    0.000     0.000 r  
+    U18                                               0.000     0.000 r  clk (IN)
+                         net (fo=0)                   0.000     0.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.498     1.498 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.800     2.298    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.101     2.399 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.584     2.983    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[10]/C
+  -------------------------------------------------------------------    -------------------
+                         FDCE (Prop_fdce_C_Q)         0.478     3.461 r  u_debounce/cnt_reg[10]/Q
+                         net (fo=2, unplaced)         0.752     4.213    u_debounce/cnt[10]
+                         LUT4 (Prop_lut4_I1_O)        0.295     4.508 r  u_debounce/cnt[19]_i_7/O
+                         net (fo=1, unplaced)         0.449     4.957    u_debounce/cnt[19]_i_7_n_0
+                         LUT5 (Prop_lut5_I4_O)        0.124     5.081 r  u_debounce/cnt[19]_i_6/O
+                         net (fo=1, unplaced)         0.449     5.530    u_debounce/cnt[19]_i_6_n_0
+                         LUT6 (Prop_lut6_I5_O)        0.124     5.654 r  u_debounce/cnt[19]_i_2/O
+                         net (fo=21, unplaced)        0.510     6.164    u_debounce/cnt[19]_i_2_n_0
+                         LUT4 (Prop_lut4_I3_O)        0.124     6.288 r  u_debounce/cnt[0]_i_1/O
+                         net (fo=1, unplaced)         0.000     6.288    u_debounce/cnt_0[0]
+                         FDCE                                         r  u_debounce/cnt_reg[0]/D
+  -------------------------------------------------------------------    -------------------
+
+                         (clock sys_clk rise edge)   20.000    20.000 r  
+    U18                                               0.000    20.000 r  clk (IN)
+                         net (fo=0)                   0.000    20.000    clk
+    U18                  IBUF (Prop_ibuf_I_O)         1.428    21.428 r  clk_IBUF_inst/O
+                         net (fo=1, unplaced)         0.760    22.187    clk_IBUF
+                         BUFG (Prop_bufg_I_O)         0.091    22.278 r  clk_IBUF_BUFG_inst/O
+                         net (fo=44, unplaced)        0.439    22.717    u_debounce/clk_IBUF_BUFG
+                         FDCE                                         r  u_debounce/cnt_reg[0]/C
+                         clock pessimism              0.121    22.838    
+                         clock uncertainty           -0.035    22.803    
+                         FDCE (Setup_fdce_C_D)        0.044    22.847    u_debounce/cnt_reg[0]
+  -------------------------------------------------------------------
+                         required time                         22.847    
+                         arrival time                          -6.288    
+  -------------------------------------------------------------------
+                         slack                                 16.559    
+
+
+
+

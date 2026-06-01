@@ -1,0 +1,66 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Sun May 31 23:18:11 2026
+# Process ID         : 385600
+# Current directory  : D:/course/DigitalDesign1/Experiment/0531ex5/ex5
+# Command line       : vivado.exe -mode batch -source C:/Users/Zsh/AppData/Local/Temp/tmp30g5v0wr.tcl
+# Log file           : D:/course/DigitalDesign1/Experiment/0531ex5/ex5/vivado.log
+# Journal file       : D:/course/DigitalDesign1/Experiment/0531ex5/ex5\vivado.jou
+# Running On         : LAPTOP-21A831KV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 9 7940HX with Radeon Graphics        
+# CPU Frequency      : 2395 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 33520 MB
+# Swap memory        : 24719 MB
+# Total Virtual      : 58240 MB
+# Available Virtual  : 2483 MB
+#-----------------------------------------------------------
+Sourcing tcl script 'D:/AMD_xilinx/2025.2/Vivado/scripts/Vivado_init.tcl'
+vivado-mcp server ready on port 10001
+SynthPilot Server: Port 9999 busy, using port 10002 instead
+SynthPilot Server: Ready on port 10002
+source C:/Users/Zsh/AppData/Local/Temp/tmp30g5v0wr.tcl
+# open_project "D:/course/DigitalDesign1/Experiment/0531ex5/ex5/ex5.xpr"
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'D:/course/DigitalDesign1/Experiment/0531ex5/ex5/ex5.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vrk160:part0:1.0 available at D:/AMD_xilinx/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vrk160\1.0\board.xml as part xcvr1602-vsva2488-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:vrk160:part0:1.1 available at D:/AMD_xilinx/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\vrk160\1.1\board.xml as part xcvr1602-vsva2488-2mp-e-s-es1 specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu208ld:part0:2.0 available at D:/AMD_xilinx/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu208ld\production\2.0\board.xml as part xczu58dr-fsvg1517-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu216ld:part0:2.0 available at D:/AMD_xilinx/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu216ld\production\2.0\board.xml as part xczu59dr-ffvf1760-2-i specified in board_part file is either invalid or not available
+WARNING: [Board 49-26] cannot add Board Part xilinx.com:zcu670ld:part0:1.0 available at D:/AMD_xilinx/2025.2/data/xhub/boards\XilinxBoardStore\boards\Xilinx\zcu670ld\1.0\board.xml as part xczu57dr-fsve1156-2-i specified in board_part file is either invalid or not available
+WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
+open_project: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 664.828 ; gain = 221.586
+# update_compile_order -fileset sim_1
+# launch_simulation
+Command: launch_simulation 
+INFO: [Vivado 12-25911] Executing simulation for 'XSim' simulator
+INFO: [Vivado 12-28535] Process started - Sun May 31 23:18:24 2026
+
+INFO: [Vivado 12-12493] Simulation top is 'tb_top'
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/course/DigitalDesign1/Experiment/0531ex5/ex5/ex5.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-72] Using boost library from 'D:/AMD_xilinx/2025.2/Vivado/tps/boost_1_72_0'
+INFO: [SIM-utils-54] Inspecting design source files for 'tb_top' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-100] Fetching design files from 'sources_1'...(this may take a while)...
+INFO: [USF-XSim-101] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/course/DigitalDesign1/Experiment/0531ex5/ex5/ex5.sim/sim_1/behav/xsim'
+'compile.bat' 不是内部或外部命令，也不是可运行的程序
+或批处理文件。
+INFO: [USF-XSim-69] 'compile' step finished in '1' seconds
+ERROR: [USF-XSim-62] 'compile' step failed with error(s) while executing 'D:/course/DigitalDesign1/Experiment/0531ex5/ex5/ex5.sim/sim_1/behav/xsim/compile.bat' script. Please check that the file has the correct 'read/write/execute' permissions and the Tcl console output for any other possible errors or warnings.
+ERROR: [Vivado 12-4473] Detected error while running simulation. Please correct the issue and retry this operation.
+ERROR: [Common 17-39] 'launch_simulation' failed due to earlier errors.
+
+    while executing
+"launch_simulation"
+    (file "C:/Users/Zsh/AppData/Local/Temp/tmp30g5v0wr.tcl" line 4)
+INFO: [Common 17-206] Exiting Vivado at Sun May 31 23:18:27 2026...

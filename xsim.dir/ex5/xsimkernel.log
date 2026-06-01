@@ -1,0 +1,7 @@
+Running: xsim.dir/ex5/xsimk.exe -simmode gui -wdb ex5.wdb -simrunnum 0 -socket 4426
+Design successfully loaded
+Design Loading Memory Usage: 10868 KB (Peak: 10868 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 12576 KB (Peak: 12576 KB)
+Simulation CPU Usage: 218 ms

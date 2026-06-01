@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Jun  1 16:47:56 2026
+# Process ID         : 644288
+# Current directory  : D:/course/DigitalDesign1/Experiment/0531ex5
+# Command line       : vivado.exe -mode batch -source C:/Users/Zsh/AppData/Local/Temp/run_debug.tcl
+# Log file           : D:/course/DigitalDesign1/Experiment/0531ex5/vivado.log
+# Journal file       : D:/course/DigitalDesign1/Experiment/0531ex5\vivado.jou
+# Running On         : LAPTOP-21A831KV
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26100
+# Processor Detail   : AMD Ryzen 9 7940HX with Radeon Graphics        
+# CPU Frequency      : 2395 MHz
+# CPU Physical cores : 16
+# CPU Logical cores  : 32
+# Host memory        : 33520 MB
+# Swap memory        : 39451 MB
+# Total Virtual      : 72971 MB
+# Available Virtual  : 21797 MB
+#-----------------------------------------------------------
+source C:/Users/Zsh/AppData/Local/Temp/run_debug.tcl
